@@ -1,0 +1,10 @@
+method,requested_s,high_mean_s,high_min_s,high_max_s,period_mean_s
+OUTTGL no delay,0,139.21e-9,138.71e-9,139.90e-9,283.54e-9
+delayMicroseconds,1e-6,1.1236e-6,1.1151e-6,1.5315e-6,2.2525e-6
+delayMicroseconds,10e-6,10.128e-6,10.081e-6,10.540e-6,20.262e-6
+delayMicroseconds,100e-6,100.16e-6,100.07e-6,100.57e-6,200.33e-6
+delay,1e-3,1.0011e-3,1.0003e-3,1.0020e-3,2.0022e-3
+delay,10e-3,10.006e-3,10.001e-3,10.009e-3,20.011e-3
+delay,100e-3,100.04e-3,100.00e-3,100.07e-3,200.14e-3
+digitalWrite + delayMicroseconds,10e-6,10.398e-6,10.351e-6,11.391e-6,20.937e-6
+digitalWrite no delay,0,425.07e-9,422.69e-9,1.4171e-6,934.83e-9

@@ -1,8 +1,6 @@
 # 02 · LED timing with an oscilloscope
 
-**Status:** Delay timing measured (week 2). Clock-on-a-pin, timer output, and Atmel-ICE stepping not done yet.
-
-**Study date:** Week 2 (Dec 2026)
+**Status:** Delay timing measured.
 
 How accurate are the Arduino core's software delays on the Grand Central M4? I toggled D13 (PB01) once per delay and measured the high time on an Analog Discovery 2 for delays from 1 µs to 100 ms. I repeated the 10 µs case with `digitalWrite()` to see what the Arduino layer costs.
 

@@ -9,22 +9,24 @@ Notes and firmware experiments for learning ARM Cortex-M4F microcontroller progr
 | Document | Topics | Status |
 |----------|--------|--------|
 | [Lesson 01: Microcontroller basics](lessons/01-microcontroller-basics.md) | Clock domains, device headers, `SYNCBUSY`, DFLL, GPIO registers, NVIC, timer counters | Complete |
-| [01 · LED blink](projects/01-led-blink/README.md) | Arduino calls and direct `PORT` register writes (`OUTTGL`) | Runs on hardware; timing not measured |
+| [01 · LED blink](projects/01-led-blink/README.md) | Arduino calls and direct `PORT` register writes (`OUTTGL`) | Runs on hardware |
+| [02 · LED timing with an oscilloscope](projects/02-led-timing/README.md) | Delay accuracy from 1 µs to 100 ms on an Analog Discovery 2, `digitalWrite` vs `OUTTGL`, the board's clock tree | Delays measured |
 
 ## Requirements
 
-- **Hardware.** Adafruit Grand Central M4 Express (ATSAMD51P20A, Cortex-M4F, 120 MHz, 1 MB Flash, 256 KB SRAM) and a USB data cable.
-- **Software.** Arduino IDE 2.x or Arduino CLI with the Adafruit SAMD Boards core.
+- **Hardware.** Adafruit Grand Central M4 Express (ATSAMD51P20A, Cortex-M4F, 120 MHz, 1 MB Flash, 256 KB SRAM) and a USB data cable. Digilent Analog Discovery 2 for measurements.
+- **Software.** Arduino IDE 2.x or Arduino CLI with the Adafruit SAMD Boards core. Digilent WaveForms. Python with `pandas` and `matplotlib` for graphs.
 
 ## Project structure
 
 - `lessons/` — Microchip University notes, one file per lesson
 - `projects/01-led-blink/` — LED blink Arduino sketch and setup guide
+- `projects/02-led-timing/` — delay-timing sketches, oscilloscope data, and the plotting script
 - `images/` — README media
 
 ## Next
 
-- Measure blink timing with an oscilloscope
+- Measure a clock and a timer output directly on a pin
 - Step through the blink with an Atmel-ICE (SWD)
 - Lesson 02
 

@@ -39,7 +39,7 @@ The LED is on for about 500 ms, then off for about 500 ms. That is the delay the
 | Nov 2026 | Arduino calls | LED `L` blinked | Not measured |
 | Nov 2026 | Register writes (`OUTTGL`) | LED `L` blinked | Not measured |
 
-**Next (planned):** measure the period with an oscilloscope and step through the code with the Atmel-ICE.
+**Measured since:** delay timing on D13 from 1 µs to 100 ms is in [02 · LED timing](../02-led-timing/README.md). Next: step through the code with the Atmel-ICE.
 
 ## Troubleshooting
 
